@@ -4,6 +4,7 @@
     padding: 20px;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
     color: #f36100;
     
 }
@@ -48,8 +49,8 @@
 }
 
 
-.main-image img{
-    width: 50em;
+.main-image img {
+    width: 100%;
     height: auto;
 }
 
